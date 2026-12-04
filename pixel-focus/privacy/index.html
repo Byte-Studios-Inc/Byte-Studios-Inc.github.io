@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pixel Focus — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #FAF8F5;
+      color: #2C2A27;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    h1 { font-size: 1.85rem; margin: 0 0 6px; }
+    h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+    .meta { color: #6E685F; font-size: 0.95rem; margin-bottom: 28px; }
+    p, li { color: #3D3A35; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a { color: #B85D3B; }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid #E6E0D6;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #E6E0D6;
+      color: #6E685F;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pixel Focus Privacy Policy</h1>
+    <p class="meta">
+      Developer: Byte Studios &middot; Package: <code>com.bytestudios.pixelfocus</code> &middot; Effective: December 4, 2026
+    </p>
+
+    <div class="card">
+      <strong>Short version:</strong> Pixel Focus has no user accounts, no developer backend server,
+      and no ads. Your focus history, blocked apps, custom companions, photos, and sounds stay on
+      your device.
+    </div>
+
+    <h2>1. Data that stays strictly on your device</h2>
+    <p>The following information is stored locally on your device and is never uploaded to Byte Studios or shared with third parties:</p>
+    <ul>
+      <li><strong>Profile &amp; focus history:</strong> Optional display name, focus sessions, categories, streaks, Pomodoro plans, focus profiles, and custom phrases.</li>
+      <li><strong>App blocking &amp; usage access:</strong> Your list of installed apps and app usage statistics (accessed via Android Usage Access) are used locally to show distracting-app insights during onboarding and to block apps you choose during a focus session.</li>
+      <li><strong>Optional Accessibility Service (Faster blocking):</strong> If you explicitly enable Faster blocking after the in-app disclosure, Pixel Focus observes foreground window change events only while a Strict mode session is active so blocked apps can be covered immediately. It does not read screen contents, text, or passwords, and never stores or transmits accessibility data.</li>
+      <li><strong>Custom companions, avatars &amp; sounds:</strong> Images, avatars, <code>.pixelpet</code> files, and custom Detox audio files are processed on-device (using on-device cutout and safety checks) and saved only in app-private storage. Exporting a <code>.pixelpet</code> file only shares it through the Android share sheet when you initiate it.</li>
+      <li><strong>NFC tags &amp; QR codes:</strong> Scanned QR codes and NFC tag identifiers are hashed and stored locally only to start or end your focus profiles.</li>
+    </ul>
+
+    <h2>2. Google Play &amp; Google SDK data</h2>
+    <p>Pixel Focus integrates official Google Android libraries that communicate with Google over HTTPS:</p>
+    <ul>
+      <li><strong>Google Play Billing:</strong> Processes and verifies your optional one-time <em>Premium</em> purchase (<code>premium_unlock</code>). Google Play handles payment details; Byte Studios never receives your payment card information.</li>
+      <li><strong>Google ML Kit (Subject Segmentation, GenAI Prompt API, Code Scanner):</strong> Image cutout, safety checks, and QR scanning run on your device. ML Kit may send limited diagnostic and usage telemetry (such as device model, OS version, app version, latency, error codes, and a per-install diagnostic ID) to Google for reliability and analytics. Your photos, prompts, and QR scan contents are not sent.</li>
+      <li><strong>Google Play AI Delivery &amp; In-App Review:</strong> Used to download the optional on-device companion check model from Google Play and to display the standard Google Play rating prompt.</li>
+    </ul>
+    <p>
+      For details on how Google handles SDK and Play Store data, see
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.
+    </p>
+
+    <h2>3. Data sharing &amp; advertising</h2>
+    <p>Byte Studios does not sell your data, does not share personal data with third parties, and does not include third-party advertising or behavioral tracking SDKs.</p>
+
+    <h2>4. Data retention &amp; deletion</h2>
+    <p>Because Pixel Focus stores your app data locally on your device with no developer server or account:</p>
+    <ul>
+      <li>You can clear your focus session history at any time in <strong>Profile &rarr; Clear session history</strong>, or delete individual profiles and custom companions in the app.</li>
+      <li>Uninstalling Pixel Focus or clearing its app storage in Android Settings permanently removes all locally stored data.</li>
+    </ul>
+
+    <h2>5. Children's privacy</h2>
+    <p>Pixel Focus does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+    <h2>6. Changes to this policy</h2>
+    <p>If we update this Privacy Policy, we will post the revised version on this page and update the effective date above.</p>
+
+    <h2>7. Contact</h2>
+    <p>
+      Questions or privacy requests? Email Byte Studios at
+      <a href="mailto:byte.studios.inc@gmail.com">byte.studios.inc@gmail.com</a>.
+    </p>
+
+    <footer>
+      &copy; 2026 Byte Studios &middot; <a href="/">Byte Studios Home</a>
+    </footer>
+  </main>
+</body>
+</html>
